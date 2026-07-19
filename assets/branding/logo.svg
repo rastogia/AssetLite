@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="AssetLite">
+  <!-- Soft shield + geometric A. Brand blue #1565C0. -->
+  <rect width="1024" height="1024" fill="#1565C0"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="56" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Soft rounded shield outline (safe-zone centered) -->
+    <path d="M512 168
+             C620 168 724 196 780 240
+             C820 272 836 320 836 384
+             C836 560 720 720 512 856
+             C304 720 188 560 188 384
+             C188 320 204 272 244 240
+             C300 196 404 168 512 168 Z"/>
+  </g>
+  <!-- Geometric A -->
+  <path fill="#FFFFFF"
+        d="M512 320
+           L650 680
+           H580
+           L548 590
+           H476
+           L444 680
+           H374
+           Z
+           M492 470
+           H532
+           L512 410
+           Z"/>
+</svg>

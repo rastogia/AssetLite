@@ -2,7 +2,7 @@
 
 **Date:** 2026-07-19  
 **Scope:** Logo / launcher icon only. Product name stays **AssetLite**.  
-**Status:** Awaiting user review before implementation plan.
+**Status:** Implemented (launcher icons via `flutter_launcher_icons`).
 
 ## Goal
 
