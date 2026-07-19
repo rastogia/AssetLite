@@ -14,6 +14,7 @@ This folder is the **source of truth** for product behavior. Code should follow 
 | ID | Document | Summary |
 |----|----------|---------|
 | — | [00-overview.md](00-overview.md) | Goals, non-goals, UX constraints |
+| — | [2026-07-19-assetlite-logo-design.md](2026-07-19-assetlite-logo-design.md) | Launcher logo (shield + A) design |
 | — | [01-architecture.md](01-architecture.md) | Stack, modules, privacy |
 | — | [02-data-model.md](02-data-model.md) | Drift schema, enums, capture fields |
 | F001 | [features/F001-assets.md](features/F001-assets.md) | Asset creation (anchor photo) |
